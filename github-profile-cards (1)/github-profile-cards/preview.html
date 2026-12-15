@@ -1,0 +1,20 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Himesh — animated GitHub profile preview</title>
+<style>
+:root{color-scheme:light;--page:#eee8e2;--ink:#241315;--surface:#fffaf6;--line:#e5d6d0}body.dark{color-scheme:dark;--page:#080607;--ink:#fbf3ec;--surface:#140a0b;--line:#2e1a1c}*{box-sizing:border-box}body{margin:0;background:var(--page);color:var(--ink);font:14px/1.5 Inter,system-ui,sans-serif;transition:background .2s,color .2s}.top{max-width:1044px;margin:26px auto 16px;padding:0 16px;display:flex;justify-content:space-between;align-items:center;gap:12px}.top h1{font-size:18px;margin:0}.top p{margin:3px 0 0;color:gray}.switch{border:1px solid var(--line);background:var(--surface);color:var(--ink);border-radius:9px;padding:10px 14px;cursor:pointer}.sheet{max-width:1044px;margin:0 auto 60px;background:var(--surface);border:1px solid var(--line);border-radius:14px;padding:16px;box-shadow:0 12px 40px #00000010}.sheet img{display:block;width:100%;height:auto;margin:0 0 14px}.pair{display:flex;gap:1.5%;margin-bottom:14px}.pair img{width:49.25%;margin:0}.projects{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin-bottom:14px}.projects img{width:100%;margin:0}.links{display:flex;justify-content:space-between;gap:1%;margin-bottom:14px}.links img{width:24%;margin:0}.note{max-width:1044px;margin:0 auto 18px;padding:0 16px;color:gray;font-size:12px}@media(max-width:600px){.sheet{margin:0 8px 30px;padding:8px}.top{margin-top:14px}.projects{grid-template-columns:1fr}.pair{gap:1%}.pair img{width:49.5%}}
+</style></head><body>
+<header class="top"><div><h1>Himesh · GitHub profile cards</h1><p>README-width preview · animation loops inside each SVG</p></div><button class="switch" id="toggle">Switch to dark</button></header>
+<p class="note">This preview is local. Use the toggle to inspect both GitHub colour schemes. Sample values and placeholder profile links are labelled in the cards/config.</p>
+<main class="sheet">
+<img data-card="01-header" alt="Himesh profile header"><img data-card="02-about" alt="About me commit log"><img data-card="03-stack" alt="Technology stack">
+<div class="pair"><img data-card="04-stats" alt="GitHub stats"><img data-card="05-languages" alt="Languages"></div>
+<img data-card="06-streak" alt="Contribution calendar"><img data-card="07-projects-heading" alt="Selected projects">
+<div class="projects"><img data-card="08-project-1" alt="Project one"><img data-card="08-project-2" alt="Project two"><img data-card="08-project-3" alt="Project three"><img data-card="08-project-4" alt="Project four"></div>
+<div class="links"><img data-card="09-link-1" alt="Instagram"><img data-card="09-link-2" alt="GitHub"><img data-card="09-link-3" alt="LinkedIn"><img data-card="09-link-4" alt="Email"></div>
+<img data-card="10-footer" alt="Git push footer">
+</main><script>
+let dark=false;const button=document.getElementById('toggle');function setTheme(){document.body.classList.toggle('dark',dark);document.querySelectorAll('[data-card]').forEach(img=>img.src=`profile/cards/${img.dataset.card}-${dark?'dark':'light'}.svg`);button.textContent=dark?'Switch to light':'Switch to dark'}button.addEventListener('click',()=>{dark=!dark;setTheme()});setTheme();
+</script></body></html>

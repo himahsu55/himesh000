@@ -1,0 +1,109 @@
+{
+  "githubUsername": "himahsu55",
+  "shortName": "HIMESH",
+  "name": "Himesh Sharma",
+  "role": "Full Stack Developer passionate about building scalable apps",
+  "location": "Add your city, country",
+  "about": [
+    {
+      "message": "Building an animated GitHub profile and developer toolkit",
+      "date": "today",
+      "sample": true
+    },
+    {
+      "message": "Exploring scalable Node.js, React and modern JavaScript patterns",
+      "date": "this week",
+      "sample": true
+    },
+    {
+      "message": "Prototyped an Android utility app",
+      "date": "last month",
+      "sample": true
+    },
+    {
+      "message": "Started building with code",
+      "date": "2024",
+      "sample": true
+    }
+  ],
+  "stack": [
+    "JavaScript",
+    "Node.js",
+    "React",
+    "Git",
+    "GitHub"
+  ],
+  "projects": [
+    {
+      "name": "project-one",
+      "url": "",
+      "description": "Add a one-sentence description of your first featured repository.",
+      "language": "JavaScript",
+      "tags": [
+        "web",
+        "app"
+      ],
+      "sample": true
+    },
+    {
+      "name": "project-two",
+      "url": "",
+      "description": "Add a one-sentence description of your second featured repository.",
+      "language": "Node.js",
+      "tags": [
+        "api",
+        "backend"
+      ],
+      "sample": true
+    },
+    {
+      "name": "project-three",
+      "url": "",
+      "description": "Add a one-sentence description of your third featured repository.",
+      "language": "React",
+      "tags": [
+        "ui",
+        "frontend"
+      ],
+      "sample": true
+    },
+    {
+      "name": "project-four",
+      "url": "",
+      "description": "Add a one-sentence description of your fourth featured repository.",
+      "language": "JavaScript",
+      "tags": [
+        "tool",
+        "open-source"
+      ],
+      "sample": true
+    }
+  ],
+  "links": [
+    {
+      "label": "Instagram",
+      "url": "https://www.instagram.com/himesh___52/?hl=en",
+      "icon": "instagram"
+    },
+    {
+      "label": "GitHub",
+      "url": "https://github.com/himahsu55",
+      "icon": "github"
+    },
+    {
+      "label": "LinkedIn",
+      "url": "",
+      "icon": "linkedin",
+      "placeholder": true
+    },
+    {
+      "label": "Email",
+      "url": "",
+      "icon": "mail",
+      "placeholder": true
+    }
+  ],
+  "photo": "profile/photo.webp",
+  "accent": "red",
+  "startedYear": 2024
+}
